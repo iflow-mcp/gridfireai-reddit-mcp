@@ -1,5 +1,5 @@
 [project]
-name = "reddit-mcp"
+name = "iflow-mcp_gridfireai-reddit-mcp"
 version = "0.1.2"
 description = "Reddit API tools and examples"
 readme = "README.md"
